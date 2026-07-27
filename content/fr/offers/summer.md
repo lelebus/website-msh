@@ -10,19 +10,6 @@ visible: true
 
 *Prix bloqués avec réservation avant le 31 mars.*
 
-## DE FIN MAI AU 30 JUILLET 2026
-
-### Séjour de **3 à 6 nuits** à **94,00 € par jour par personne** :
-- Séjour en chambre double, en demi-pension (boissons non incluses) ;
-- Enfants jusqu'à 2 ans (non révolus) : **20,00 € par jour** ;
-- Enfants jusqu'à 12 ans (non révolus) partageant la chambre des parents (3ème et 4ème lit) : **50,00 € par jour par enfant**.
-
-### Séjour avec un minimum de **7 nuits** à **89,00 € par jour par personne** :
-- Séjour en chambre double, en demi-pension (boissons non incluses) ;
-- **Une entrée gratuite de deux heures dans l'espace Spa exclusif (selon disponibilité)** ;
-- Enfants jusqu'à 2 ans (non révolus) : **20,00 € par jour** ;
-- Enfants jusqu'à 12 ans (non révolus) partageant la chambre des parents (3ème et 4ème lit) : **50,00 € par jour par enfant**.
-
 ## DU 31 JUILLET AU 7 AOÛT 2026
 
 ### Séjour de **3 à 6 nuits** à **99,00 € par jour par personne** :
