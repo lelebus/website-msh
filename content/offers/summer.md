@@ -8,32 +8,6 @@ date: 2026-10-31T06:03:07.000Z
 visible: true
 ---
 
-## DAL 31 LUGLIO AL 7 AGOSTO 2026
-
-### Soggiorno da **3 a 6 notti** a € 99,00 al giorno a persona:
-- Vacanza in camera doppia, trattamento mezza pensione (bevande escluse);
-- Bambini fino a 2 anni (non compiuti) a € 20,00 al giorno;
-- Bambini fino a 12 anni (non compiuti) in camera con i genitori 3° e 4° letto a € 60,00 al giorno a bambino.
-
-### Soggiorno con minimum stay di **7 giorni** a € 95,00 al giorno a persona:
-- Vacanza in camera doppia, trattamento mezza pensione (bevande escluse);
-- **Un'entrata gratuita in esclusiva area Spa di due ore (in base alla disponibilità)**;
-- Bambini fino a 2 anni (non compiuti) a € 20,00 al giorno;
-- Bambini fino a 12 anni (non compiuti) in camera con i genitori 3° e 4° letto a € 60,00 al giorno a bambino.
-
-## DALL'8 AL 22 AGOSTO 2026
-
-### Soggiorno da **3 a 6 notti** a € 119,00 al giorno a persona:
-- Vacanza in camera doppia, trattamento mezza pensione (bevande escluse);
-- Bambini fino a 2 anni (non compiuti) a € 20,00 al giorno;
-- Bambini fino a 12 anni (non compiuti) in camera con i genitori 3° e 4° letto a € 65,00 al giorno a bambino.
-
-### Soggiorno con minimum stay di **7 giorni** a € 115,00 al giorno a persona:
-- Vacanza in camera doppia, trattamento mezza pensione (bevande escluse);
-- **Un'entrata gratuita in esclusiva area Spa di due ore (in base alla disponibilità)**;
-- Bambini fino a 2 anni (non compiuti) a € 20,00 al giorno;
-- Bambini fino a 12 anni (non compiuti) in camera con i genitori 3° e 4° letto a € 65,00 al giorno a bambino.
-
 ## DAL 23 AL 29 AGOSTO 2026
 
 ### Soggiorno da **3 a 6 notti** a € 99,00 al giorno a persona:
