@@ -6,20 +6,28 @@ tags:
   - restaurant
   - spa
   - winter
-date: 2025-03-12T06:03:07.000Z
+date: 2027-03-30T06:03:07.000Z
 visible: true
 ---
 
-# Paquete 4=3
+# Dolomiti de Invierno
 
-*Oferta válida del 7 de enero al 16 de marzo de 2025\
-(de domingo a jueves, excluida la semana de Carnaval)*
+*Paquete con reservas anticipadas __hasta el 20 de diciembre de 2026__\
+Oferta válida del 7 de enero al 30 de marzo de 2027\
+(excluida la semana de Carnaval)*
 
-**4 noches al precio de 3** en habitación doble a partir de €240 por persona, con media pensión.
+## De domingo a jueves
+
+- **2 noches** en habitación doble a partir de €169 por persona, con media pensión;
+- **4 días al precio de 3** a partir de €255 por persona, con media pensión.
+
+## Viernes y sábado
+
+- **2 noches** en habitación doble a partir de €189 por persona, con media pensión.
 
 ## Oferta para Familias
 
-- Niños hasta 12 años (en habitación con los padres): €50 por día para el 3º y 4º cama;
+- Niños hasta 12 años (en habitación con los padres): €55 por día para el 3º y 4º cama;
 - Niños hasta 1 año: €20 por día.
 
 :conditions

@@ -16,13 +16,13 @@ L'accesso all'area benessere è consentito esclusivamente con l'utilizzo dei nos
 Puoi prenotare il tuo set in anticipo o acquistarlo direttamente in hotel:
 
 - **€13 per persona** se prenotato in anticipo;
-- **€16 per persona** se richiesto in struttura;
+- **€17 per persona** se richiesto in struttura;
 - **€6 per bambini** (€7 in struttura), incluso solo il telo corpo.
 - **SPA privata per famiglie**: 2 ore a €45 per nucleo familiare (disponibile su prenotazione e in base alla disponibilità; accesso riservato agli adulti)
 
 **Orari Piscina:**
 
-- **Apertura**: 7:00 - 8:30 e 11:00 - 20:10
+- **Apertura**: 7:00 - 8:30 e 11:00 - 20:00
 - **Orario bambini**: 13:30 - 18:30 (cuffia facoltativa)
 
 ### SPA Esclusiva

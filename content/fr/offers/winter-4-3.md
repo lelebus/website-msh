@@ -6,20 +6,28 @@ tags:
   - restaurant
   - spa
   - winter
-date: 2025-03-12T06:03:07.000Z
+date: 2027-03-30T06:03:07.000Z
 visible: true
 ---
 
-# Forfait 4=3
+# Dolomites en hiver
 
-*Offre valable du 7 janvier au 16 mars 2025\
-(de dimanche à jeudi, sauf la semaine de Carnaval)*
+*Forfait avec réservation anticipée __avant le 20 décembre 2026__\
+Offre valable du 7 janvier au 30 mars 2027\
+(sauf la semaine de Carnaval)*
 
-**4 nuits au prix de 3** en chambre double à partir de 240 € par personne, en demi-pension.
+## Du dimanche au jeudi
+
+- **2 nuits** en chambre double à partir de 169 € par personne, en demi-pension ;
+- **4 jours au prix de 3** à partir de 255 € par personne, en demi-pension.
+
+## Vendredi et samedi
+
+- **2 nuits** en chambre double à partir de 189 € par personne, en demi-pension.
 
 ## Offre Famille
 
-- Enfants jusqu'à 12 ans (dans la chambre des parents) : 50 € par jour pour le 3e et 4e lit ;
+- Enfants jusqu'à 12 ans (dans la chambre des parents) : 55 € par jour pour le 3e et 4e lit ;
 - Enfants jusqu'à 1 an : 20 € par jour.
 
 :conditions

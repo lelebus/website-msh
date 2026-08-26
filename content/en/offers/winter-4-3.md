@@ -6,20 +6,28 @@ tags:
   - restaurant
   - spa
   - winter
-date: 2025-03-12T06:03:07.000Z
+date: 2027-03-30T06:03:07.000Z
 visible: true
 ---
 
-# 4=3 Package
+# Dolomites in Winter
 
-*Offer valid from January 7 to March 16, 2025\
-(from Sunday to Thursday, excluding Carnival week)*
+*Early booking package __by December 20, 2026__\
+Offer valid from January 7 to March 30, 2027\
+(excluding Carnival week)*
 
-**4 nights for the price of 3** in a double room starting from €240 per person, half-board treatment.
+## Sunday to Thursday
+
+- **2 nights** in a double room starting from €169 per person, half board;
+- **4 days for the price of 3** starting from €255 per person, half board.
+
+## Friday and Saturday
+
+- **2 nights** in a double room starting from €189 per person, half board.
 
 ## Family Offer
 
-- Children up to 12 years old (in room with parents): €50 per day for the 3rd and 4th bed;
+- Children up to 12 years old (in room with parents): €55 per day for the 3rd and 4th bed;
 - Children up to 1 year old: €20 per day.
 
 :conditions

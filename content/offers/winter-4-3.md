@@ -1,25 +1,33 @@
 ---
-title: Dolomiti d'Inverno 4=3
-description: Immergiti nella magia delle Dolomiti in inverno con un soggiorno speciale e un giorno in omaggio!
+title: Dolomiti d'inverno
+description: Immergiti nella magia delle Dolomiti in inverno con un soggiorno speciale!
 tags:
   - hotel
   - restaurant
   - spa
   - winter
-date: 2025-03-12T06:03:07.000Z
+date: 2027-03-30T06:03:07.000Z
 visible: true
 ---
 
-# Pacchetto 4=3
+# Dolomiti d'inverno
 
-*Offerta valida dal 7 gennaio al 16 marzo 2025\
-(da domenica a giovedì, esclusa la settimana di Carnevale)*
+*Pacchetto con prenotazioni anticipate __entro il 20 dicembre 2026__\
+Offerta valida dal 7 gennaio al 30 marzo 2027\
+(esclusa la settimana di Carnevale)*
 
-**4 notti al prezzo di 3** in camera doppia a partire da €240 a persona, trattamento mezza pensione.
+## Da domenica a giovedì
+
+- **2 notti** in camera doppia a partire da €169 a persona, trattamento mezza pensione;
+- **4 giorni al prezzo di 3** a partire da €255 a persona, trattamento mezza pensione.
+
+## Venerdì e sabato
+
+- **2 notti** in camera doppia a partire da €189 a persona, trattamento mezza pensione.
 
 ## Offerta Family
 
-- Bambini fino ai 12 anni (in camera con i genitori): €50 al giorno per il 3° e 4° letto;
+- Bambini fino ai 12 anni (in camera con i genitori): €55 al giorno per il 3° e 4° letto;
 - Bambini fino a 1 anno: €20 al giorno.
 
 :conditions
