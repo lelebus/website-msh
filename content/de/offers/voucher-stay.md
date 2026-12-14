@@ -12,7 +12,7 @@ visible: true
 ---
 # Geschenkgutschein: 2 Nächte für 2 Personen
 
-Halbpension und Zugang zum Wellnessbereich mit Spa & Pool (inklusive Pool-Set) während des gesamten Aufenthalts:
+Halbpension, ein exklusiver zweistündiger Zugang zum Spa- und Wellnessbereich sowie Zugang zum Pool (inklusive Pool-Set) während des gesamten Aufenthalts:
 
-- **Von Sonntag bis Donnerstag:** €340
-- **Von Freitag bis Samstag:** €370
+- **Von Sonntag bis Donnerstag:** €390
+- **Von Freitag bis Samstag:** €420

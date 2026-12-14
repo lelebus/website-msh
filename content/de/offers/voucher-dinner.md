@@ -14,4 +14,4 @@ visible: true
 
 Candle-Light-Dinner für 2 Personen mit einer Flasche Wein, ausgewählt von unserem Sommelier.
 
-**Preis: € 120,00**
+**Preis: € 140,00**

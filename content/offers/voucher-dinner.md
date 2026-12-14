@@ -14,4 +14,4 @@ visible: true
 
 Cena a lume di candela per 2 persone con bottiglia scelta dal nostro sommelier.
 
-**Prezzo: € 120,00**
+**Prezzo: € 140,00**

@@ -14,4 +14,4 @@ visible: true
 
 Candlelit dinner for 2 with a bottle selected by our sommelier.
 
-**Price: €120.00**
+**Price: €140.00**

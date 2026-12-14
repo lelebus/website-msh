@@ -14,4 +14,4 @@ visible: true
 
 Dîner aux chandelles pour 2 personnes avec une bouteille choisie par notre sommelier.
 
-**Prix : 120,00 €**
+**Prix : 140,00 €**

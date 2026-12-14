@@ -14,4 +14,4 @@ visible: true
 
 Ingresso per 2 persone nella nostra area benessere con Spa & Piscina, inclusi Pool Set e 2 ore di Spa in esclusiva, e Cena degustazione (4 portate con vino in abbinamento).
 
-**Prezzo: € 200,00**
+**Prezzo: € 230,00**

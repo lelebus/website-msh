@@ -15,4 +15,4 @@ visible: true
 Regala una experiencia inolvidable con una cena a la luz de las velas para dos personas.  
 Incluye una botella seleccionada por nuestro sommelier para hacer la velada aún más especial.
 
-**Precio: € 120,00**
+**Precio: € 140,00**

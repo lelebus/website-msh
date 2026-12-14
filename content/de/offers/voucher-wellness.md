@@ -14,4 +14,4 @@ visible: true
 
 Eintritt für 2 Personen in unseren Wellnessbereich mit Spa & Pool, einschließlich Pool-Set und 2 Stunden exklusive Spa-Nutzung, sowie ein Degustationsdinner (4 Gänge mit Weinbegleitung).
 
-**Preis: € 200,00**
+**Preis: € 230,00**

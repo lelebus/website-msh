@@ -12,7 +12,7 @@ visible: true
 ---
 # Bon cadeau : 2 nuits pour 2 personnes
 
-Demi-pension et accès à l'area bien-être avec Spa & Piscine (Pool Set inclus) pendant tout le séjour :
+Demi-pension, un accès exclusif de deux heures à l'espace Spa & Bien-être, et accès à la Piscine (Pool Set inclus) pendant tout le séjour :
 
-- **Du dimanche au jeudi :** 340 €
-- **Du vendredi au samedi :** 370 €
+- **Du dimanche au jeudi :** 390 €
+- **Du vendredi au samedi :** 420 €

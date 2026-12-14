@@ -15,4 +15,4 @@ visible: true
 
 Entrance for 2 people to our wellness area with Spa & Pool, including Pool Set and 2 hours of exclusive Spa access, followed by a tasting dinner (4 courses with wine pairing).
 
-**Price: €200.00**
+**Price: €230.00**

@@ -16,5 +16,5 @@ visible: true
 
 1 nuit pour deux personnes avec dîner dégustation (4 plats avec vin assorti) et accès à l'espace bien-être avec Spa & Piscine, incluant Pool Set et 2 heures de Spa en exclusivité.
 
-**Prix du dimanche au jeudi : 340,00 €**
-**Prix du vendredi au samedi : 370,00 €**
+**Prix du dimanche au jeudi : 360,00 €**
+**Prix du vendredi au samedi : 390,00 €**

@@ -13,7 +13,7 @@ visible: true
 
 # Gift Voucher: 2 Nights for 2 People
 
-Half-board treatment and access to the wellness area with Spa & Pool (including Pool Set) for the entire stay:
+Half-board treatment, one exclusive two-hour access to the Spa & Wellness area, and access to the Pool (including Pool Set) for the entire stay:
 
-- **From Sunday to Thursday:** €340
-- **From Friday to Saturday:** €370
+- **From Sunday to Thursday:** €390
+- **From Friday to Saturday:** €420

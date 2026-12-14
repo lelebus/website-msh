@@ -13,7 +13,7 @@ visible: true
 
 # Vale regalo: 2 noches para 2 personas
 
-Incluye media pensión y acceso a la zona de bienestar con Spa & Piscina (Pool Set incluido) durante toda la estancia:
+Media pensión, un acceso exclusivo de dos horas a la zona Spa & Bienestar, y acceso a la Piscina (Pool Set incluido) durante toda la estancia:
 
-- **De domingo a jueves:** €340  
-- **De viernes a sábado:** €370
+- **De domingo a jueves:** €390
+- **De viernes a sábado:** €420
